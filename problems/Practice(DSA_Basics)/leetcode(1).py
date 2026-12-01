@@ -42,7 +42,19 @@ target=9
 def TwoSum(nums,target):
     seen={}
     for i in range(len(nums)):
+        print(i)
         complementry=target-nums[i]
+<<<<<<< HEAD
+=======
+        print(target,"-",nums[i],"=",complementry)
+        if complementry in seen:
+            print("==",seen[complementry],nums.index(complementry))
+            # return seen[complementry]
+        else:
+            seen[nums[i]]=i
+        print(seen)
+        
+>>>>>>> fdb2e4bb2e3fab5f648e3e1dc34eb150fde9cded
 
         if complementry in seen:
             return [seen[complementry],i]
