@@ -30,11 +30,10 @@ def containsDuplicate(nums):
     #         return True
     #     return False
     
-    for num in nums:
-        if num in seen:
-            return True
-        seen.add(num)
+    if len(seen)!=len(lis):
+        return False
+    return True
 print(containsDuplicate(lis))
 
 
-
+# naren
