@@ -4,7 +4,13 @@ public class ExerciseTwo {
         int b=45;
         int c=30;
         if(a>b && a>c){
-            System.out.println("a is greatest")
+            System.out.println("a is greatest");
+        }
+        if(b>a && b>c){
+            System.out.println("b is greatest");
+        }
+        else{
+            System.out.println("c is greatest");
         }
     }
 }
