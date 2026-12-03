@@ -5,7 +5,7 @@ public class EvenOdd {
             System.out.println("Even");
         }
         else{
-            System.out.print("Odd");
+            System.out.println("Odd");
         }
     }    
 }
