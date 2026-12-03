@@ -13,7 +13,7 @@
 public class Main{   
 // Creats a class named Intro
     public static void main(String[] args) {
-        // Main()  Entry pointof the application
+        // Main()  Entry point of the application
         // public  Accessible from anywhere
         // static  Can be called without creating an object
         // void    Does not return a value
