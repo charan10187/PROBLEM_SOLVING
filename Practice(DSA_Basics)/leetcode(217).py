@@ -36,4 +36,4 @@ def containsDuplicate(nums):
 print(containsDuplicate(lis))
 
 
-# naren
+# Completed

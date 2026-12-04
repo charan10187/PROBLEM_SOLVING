@@ -27,3 +27,7 @@ class Solution:
         
         # Step 4: Return True if all frequencies match
         return True
+sol=Solution()
+print(sol.isAnagram("anagram","nagaram"))
+
+# Completed

@@ -20,7 +20,7 @@
 import re
 def isPalindrome(s) -> bool:
     rev = ""
-    cleared_s= re.sub(r'[^a-zA-Z]', '', s)
+    cleared_s= re.sub(r'[^a-zA-Z0-9]', '', s)
     upper_s = cleared_s.upper()
     for ch in upper_s:
         rev = ch + rev
@@ -31,3 +31,5 @@ def isPalindrome(s) -> bool:
         return False
 s="0rac a car0"
 print(isPalindrome(s))
+
+# Completed 
