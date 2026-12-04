@@ -22,17 +22,21 @@
 # 1 <= nums.length <= 105
 # -109 <= nums[i] <= 109
 
-lis=[1, 1, 1, 3, 3, 4, 3, 2, 4, 2]
+lis = [1, 1, 1, 3, 3, 4, 3, 2, 4, 2]
 seen = set()
+
+
 def containsDuplicate(nums):
     # for num in nums:
     #     if nums.count(num)>1:
     #         return True
     #     return False
-    
-    if len(seen)!=len(lis):
+
+    if len(seen) != len(lis):
         return False
     return True
+
+
 print(containsDuplicate(lis))
 
 
