@@ -23,7 +23,7 @@
 # 0 <= prices[i] <= 104
 
 
-prices=[7,1,5,3,6,4]
+prices=[7,6,5,3,6,4,1]
 min_price=prices[0]
 profit=0
 
@@ -34,6 +34,8 @@ for i in range(len(prices)):
     if prices[i]<min_price:
         min_price=prices[i]
 print(profit)
+
+
 
 
 
