@@ -35,7 +35,7 @@ for i in range(len(prices)):
         min_price=prices[i]
 print(profit)
 
-
+# Completed 
 
 
 
