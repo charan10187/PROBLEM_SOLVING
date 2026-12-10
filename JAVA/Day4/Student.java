@@ -25,24 +25,16 @@ public class Student {
         else{
             System.out.printf("Average: %.2f%n",avg);
             System.out.println("false");
+        }
 
-        switch (avg) {
-            case (avg>=90):
-                System.out.println("Gread : A");
-                break;
-            case (avg<=90 && avg>75):
-                System.out.println("Gread : B");
-                break;
-            case (avg<=75 && avg>60):
-                System.out.println("Gread : C");
-                break;
-            case (avg<=60 && avg>40):
-                System.out.println("Gread : D");
-                break;
-            default:
-                System.out.println("Gread : D");
-                break;
+        Float marks=avg;
+        switch (marks) {
+            case Float m when m>=90 -> System.out.println("Gread : A");
+            case Float m when m>=75 -> System.out.println("Gread : B");
+            case Float m when m>=60 -> System.out.println("Gread : C");
+            case Float m when m>=40 -> System.out.println("Gread : D");
+            default -> System.out.println("Fail");
         }
-        }
+        
     }
 }
