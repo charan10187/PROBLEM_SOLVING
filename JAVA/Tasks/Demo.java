@@ -1,13 +1,13 @@
 
 
-import java.io.FileInputStream;
+// import java.io.FileInputStream;
 
-public class Demo {
-    public static void min(String [] args){
-        String srcpath="file location";
-        FileInputStream fis=new FileInputStream(srcpath);
+// public class Demo {
+    // public static void min(String [] args){
+        // String srcpath="file location";
+        // FileInputStream fis=new FileInputStream(srcpath);
 
-        int value = fis.read()
+        // int value = fis.read();
 
-    }
-}
+    // }
+// }

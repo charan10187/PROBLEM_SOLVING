@@ -1,4 +1,4 @@
-package JAVA.Day2;
+
 public class ExerciseThree{
     public static void main(String [] args){
         int age=22;
