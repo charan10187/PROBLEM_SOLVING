@@ -1,7 +1,7 @@
 public class ForLoop {
     public static void main(String [] args){
-        int a=10;
-        int b=10;
-        System.out.println((a,b)->{(a+b)};);
-        }
+        for (int i=1;i<=10;i++){
+            System.out.println("Hi! Charan for the "+i +" time");
     }
+}
+}
