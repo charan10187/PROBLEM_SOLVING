@@ -1,5 +1,8 @@
 import java.util.Scanner;
 public class Student {
+    /**
+     * @param args
+     */
     public static void main(String [] args){
         Scanner sc= new Scanner(System.in);
 
@@ -18,7 +21,7 @@ public class Student {
         
         float avg = total/3;
 
-        if(avg>=40){
+        if(avg >= 40){
             System.out.printf("Average: %.2f%n",avg);
             System.out.println("true");
         }
@@ -36,5 +39,9 @@ public class Student {
             default -> System.out.println("Fail");
         }
         
+    }
+
+    private static boolean extracted(float avg) {
+        return avg>=40;
     }
 }
