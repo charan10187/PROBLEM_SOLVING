@@ -1,42 +1,47 @@
 /**
  * Bankaccount
- */
+*/
+import java.util.Scanner;
 class BankAccount {
 
     private String accountHolder;
-    private Double balance;
+    private int balance;
 
-    BankAccount(String accountHolder , double balance){
+    BankAccount(String accountHolder , int balance){
 
         this.accountHolder=accountHolder;
         this.balance=balance;
 
     }
-    void deposit(Double amount){
+    void deposit(int amount){
         // this.amount=amount;
         balance+=amount;
     }
-    void withdrawal(Double amount){
+    void withdrawal(int amount){
         if (balance>=amount){
             balance-=amount;
         }
     }
-     double getBalance() {
+     int getBalance() {
         return balance;
     }
 }
-
 public class Main{
     public static void main(String [] args){
 
+        Scanner sc= new Scanner(System.in);
+        
         BankAccount acc = new BankAccount("charan",1000);
 
-        acc.deposit(500.0);
-        acc.withdrawal(200.0);
+        acc.deposit(500);
+        acc.withdrawal(200);
         System.out.println(acc.getBalance());
+        while(true){
+
+        }
 
 
 
     }
 
-}
+}  
