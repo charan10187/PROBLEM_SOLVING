@@ -30,7 +30,7 @@ public class Main{
     public static void main(String [] args){
 
         Scanner sc= new Scanner(System.in);
-        
+
         BankAccount acc = new BankAccount("charan",1000);
 
         acc.deposit(500);
@@ -39,8 +39,6 @@ public class Main{
         while(true){
 
         }
-
-
 
     }
 

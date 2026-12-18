@@ -27,3 +27,7 @@ public class Demo {
 // objects which points to something like charan, car, hp laptop etc..
 
 // here laptop is class amd hp laptop is an object
+
+
+// class defination :class os a collection of entities 
+// object defination : object is a entity of a class
