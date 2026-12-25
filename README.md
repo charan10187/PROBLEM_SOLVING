@@ -32,31 +32,25 @@ Data Structures & Algorithms are essential for building efficient software and s
 3. Read the notes, implement algorithms by hand, and test with sample cases.
 4. Track progress by marking problems you've solved and writing short summaries of patterns you learned.
 
-## Suggested Study Plan (8–12 weeks)
-
-Week 1–2 — Fundamentals
-- Language basics: variables, control flow, functions
-- Complexity analysis (Big-O), arrays, strings
-
-Week 3–4 — Linear Structures
-- Linked lists, stacks, queues
-- Two-pointer techniques, sliding window
-
-Week 5–6 — Trees & Recursion
-- Binary trees, binary search trees
-- Tree traversals, recursion patterns
-
-Week 7–8 — Hashing & Sorting
-- Hash maps/sets, collision handling
-- Quick sort, merge sort, heap sort
-
-Week 9–10 — Graphs & Advanced Topics
-- Graph representations, BFS, DFS, shortest paths
-- Intro to dynamic programming
-
-Week 11–12 — Interview Preparation
-- Timed problem-solving sessions
-- Mock interviews and review of weak topics
+## Complete LeetCode roadmap
+1. Arrays & Strings
+2. Sorting
+3. Hash Maps & Sets
+4. Prefix Sum & Suffix Sum
+5. Two Pointers
+6. Sliding Window
+7. Stacks & Queues
+8. Binary Search
+9. Linked Lists
+10. Recursion
+11. Backtracking
+12. Trees & Binary Search Trees
+13. Heaps & Priority Queues
+14. Greedy Algorithms
+15. Bit Manipulation
+16. Graphs
+17. Union-Find
+18. Dynamic Programming
 
 ## Recommended Resources
 
