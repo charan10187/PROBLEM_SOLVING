@@ -17,6 +17,6 @@
 # Explanation: Rob house 1 (money = 2), rob house 3 (money = 9) and rob house 5 (money = 1).
 # Total amount you can rob = 2 + 9 + 1 = 12.
 
-nums = [2, 7, 9, 3, 1]
+nums = [2, 1, 1, 2]
 for i in range(0,len(nums),2):
     print(nums[i])
